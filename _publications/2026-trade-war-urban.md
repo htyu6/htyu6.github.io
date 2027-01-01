@@ -8,12 +8,12 @@ category: journal_submissions
 author_profile: true
 excerpt: Studies how exposure to the U.S.–China trade war reshaped Chinese cities’ sectoral composition, documenting
   a relative shift toward goods production rather than a clear contraction in service output.
-status: Revise & resubmit at *China Economic Review*
+status: Revise & resubmit (second round) at *China Economic Review*
 ---
 
 **Authors:** **Haotian Yu**
 
-**Status:** Revise & resubmit at *China Economic Review* (2026)
+**Status:** Revise & resubmit (second round) at *China Economic Review* (2026)
 
 ### Summary
 
